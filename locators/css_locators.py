@@ -78,8 +78,7 @@ try:
     #middle CSS
     input6 = driver.find_element(By.CSS_SELECTOR,"[placeholder *= 'ai']")
     #middle xPath
-    input7 = input7 = driver.find_element(By.XPATH, "//*[contains(@placeholder,'ai')]")
-
+    input7 = driver.find_element(By.XPATH, "//*[contains(@placeholder,'ai')]")
 
     #LINK_TEXT & PARTIAL_LINK_TEXT
     #home = driver.find_element(By.LINK_TEXT, "HOME")
@@ -95,8 +94,5 @@ try:
     #item = driver.find_element(By.CSS_SELECTOR,"#customers tr:first-child")
 #last row
     #italy = driver.find_element(By.CSS_SELECTOR,"#customers tr:last-child")
-
-
-
 finally:
     driver.quit()

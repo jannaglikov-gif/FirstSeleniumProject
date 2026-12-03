@@ -218,3 +218,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PyCharm settings
+.idea/
+
+# Virtual environment
+.venv/
+
+# Python cache
+*.pyc
+
